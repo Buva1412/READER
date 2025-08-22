@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" class="bg-white text-black dark:bg-black dark:text-gray-300">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reader Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="transition-colors duration-300">
+
+  <!-- 🌗 Theme Toggle -->
+  <div class="p-4 flex justify-end">
+    <button onclick="document.documentElement.classList.toggle('dark')" class="px-4 py-2 bg-gray-200 dark:bg-gray-700 rounded">
+      Toggle Theme
+    </button>
+  </div>
+
+  <!-- 📋 Dashboard -->
+  <section class="p-6">
+    <h1 class="text-3xl font-bold mb-4">📚 Reader Dashboard</h1>
+    <ul class="list-disc list-inside space-y-2">
+      <li>Recent Reads</li>
+      <li>Reading Goals</li>
+      <li>Bookmarks</li>
+      <li>Notes & Highlights</li>
+      <li>Statistics & Progress</li>
+    </ul>
+  </section>
+
+  <!-- ⚙️ Settings Panel -->
+  <section class="p-6 bg-gray-100 dark:bg-gray-800 rounded-lg max-w-xl mx-auto mt-8">
+    <h2 class="text-2xl font-semibold mb-4">⚙️ Download Settings</h2>
+    <div class="space-y-4">
+      <div>
+        <label class="block font-medium">Language</label>
+        <select class="w-full p-2 rounded bg-white dark:bg-gray-700">
+          <option>English</option>
+          <option>Hindi</option>
+          <option>Tamil</option>
+        </select>
+      </div>
+      <div>
+        <label class="block font-medium">Theme</label>
+        <select class="w-full p-2 rounded bg-white dark:bg-gray-700">
+          <option>Light (Ash)</option>
+          <option>Dark (Black)</option>
+        </select>
+      </div>
+      <div>
+        <label class="block font-medium">Voice</label>
+        <select class="w-full p-2 rounded bg-white dark:bg-gray-700">
+          <option>Male</option>
+          <option>Female</option>
+        </select>
+      </div>
+      <div>
+        <label class="block font-medium">Speed</label>
+        <input type="range" min="0.5" max="2" step="0.1" class="w-full" />
+      </div>
+      <div>
+        <label class="block font-medium">Notifications</label>
+        <input type="checkbox" checked class="mr-2" /> Enable
+      </div>
+      <div>
+        <label class="block font-medium">Library</label>
+        <input type="checkbox" checked class="mr-2" /> Sync with cloud
+      </div>
+      <div>
+        <label class="block font-medium">Favourites</label>
+        <input type="checkbox" class="mr-2" /> Show only starred
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔊 Floating Voice Speaker -->
+  <button class="fixed bottom-6 right-6 bg-blue-600 text-white p-4 rounded-full shadow-lg hover:bg-blue-700 transition">
+    🔊
+  </button>
+
+</body>
+</html>
